@@ -51,7 +51,6 @@ A Windows desktop RTSP camera monitoring suite built with Flutter and `media_kit
 ### Run & Test
 
 ```powershell
-cd tapo_stream
 flutter pub get
 flutter analyze
 flutter test
@@ -61,14 +60,13 @@ flutter run -d windows
 ### Build Release
 
 ```powershell
-cd tapo_stream
 flutter build windows --release
 ```
 
 ## Project Structure
 
 ```text
-tapo_stream/
+tapovision/
 ├── lib/
 │   ├── controllers/   # CameraController state management
 │   ├── models/        # CameraModel & RTSP URL/host normalization
